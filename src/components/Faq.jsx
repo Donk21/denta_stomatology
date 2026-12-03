@@ -8,7 +8,7 @@ export default function Faq() {
   return (
     <section className="section section--tint" id="faq">
       <div className="container container--narrow">
-        <SectionHead eyebrow="FAQ" title="Частые вопросы" />
+        <SectionHead center eyebrow="FAQ" title="Частые вопросы" />
         <div className="faq">
           {FAQ.map((item, i) => {
             const isOpen = open === i

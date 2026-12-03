@@ -8,7 +8,7 @@ export default function Hero({ onBook }) {
         <div className="hero__text">
           <span className="eyebrow">Стоматология в центре Москвы</span>
           <h1>
-            Здоровая улыбка <span className="accent">без боли и стресса</span>
+            Здоровая улыбка <span className="serif">без боли и&nbsp;стресса</span>
           </h1>
           <p>
             Лечение, имплантация, ортодонтия и эстетика в одной клинике. Фиксированная стоимость в плане лечения и
@@ -39,12 +39,22 @@ export default function Hero({ onBook }) {
         </div>
         <div className="hero__media">
           <img src="/assets/clinic.png" alt="Кабинет клиники Denta" />
-          <div className="hero__badge">
-            <Icon name="shield" size={22} />
+          <div className="hero__badge hero__badge--consult">
+            <span className="hero__badge-icon">
+              <Icon name="shield" size={20} />
+            </span>
             <span>
-              Бесплатная
-              <br />
-              консультация
+              Бесплатная консультация
+              <small>и план лечения с ценами</small>
+            </span>
+          </div>
+          <div className="hero__badge hero__badge--rating">
+            <span className="hero__badge-icon hero__badge-icon--clay">
+              <Icon name="star" size={20} />
+            </span>
+            <span>
+              4.9 из 5
+              <small>средняя оценка пациентов</small>
             </span>
           </div>
         </div>

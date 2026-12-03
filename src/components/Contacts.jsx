@@ -50,7 +50,7 @@ export default function Contacts({ onBook }) {
           <div className="contacts__map">
             <iframe
               title="Карта проезда"
-              src="https://yandex.ru/map-widget/v1/?ll=37.633%2C55.776&z=15"
+              src={`https://yandex.ru/map-widget/v1/?ll=${CLINIC.coords.join('%2C')}&z=16&pt=${CLINIC.coords.join('%2C')}%2Cpm2gnm`}
               loading="lazy"
             />
           </div>

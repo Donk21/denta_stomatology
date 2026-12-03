@@ -1,22 +1,34 @@
 :root {
-  --green: #a7d984;
-  --green-soft: #e9f5df;
-  --green-dark: #7fb85a;
-  --snow: #fffafa;
-  --olive: #5f5414;
-  --olive-80: #5f5414cc;
-  --olive-60: #5f541499;
-  --olive-10: #5f54141a;
-  --text: #2f2a0a;
-  --radius: 20px;
-  --radius-sm: 12px;
-  --shadow: 0 10px 30px -12px rgba(95, 84, 20, 0.25);
+  /* Спокойная палитра: тёплый льняной фон, глубокий хвойный, шалфей и мягкая глина */
+  --bg: #f7f5f0;
+  --surface: #ffffff;
+  --sage-50: #eef3ee;
+  --sage-100: #dfe9e1;
+  --sage-300: #a9c4b0;
+  --sage-500: #6f9a84;
+  --pine: #2f5a4e;
+  --pine-dark: #234539;
+  --deep: #1d3530;
+  --clay: #e9d8c7;
+  --clay-dark: #b9805c;
+  --ink: #1e2e2b;
+  --ink-70: rgba(30, 46, 43, 0.72);
+  --ink-50: rgba(30, 46, 43, 0.55);
+  --line: rgba(30, 46, 43, 0.1);
+
+  --radius: 24px;
+  --radius-sm: 14px;
+  --shadow: 0 1px 2px rgba(30, 46, 43, 0.04), 0 12px 32px -18px rgba(30, 46, 43, 0.22);
+  --shadow-lg: 0 24px 60px -28px rgba(30, 46, 43, 0.35);
   --header-h: 76px;
 
-  font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  color: var(--text);
-  background: var(--snow);
-  line-height: 1.55;
+  --font-sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -32,15 +44,17 @@ html {
 
 body {
   margin: 0;
-  background: var(--snow);
+  background: var(--bg);
   overflow-x: hidden;
 }
 
 h1,
 h2,
 h3 {
-  color: var(--olive);
+  color: var(--ink);
   line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.015em;
   margin: 0;
 }
 
@@ -69,8 +83,12 @@ textarea {
   color: inherit;
 }
 
+::selection {
+  background: var(--sage-100);
+}
+
 :focus-visible {
-  outline: 3px solid var(--green-dark);
+  outline: 3px solid var(--sage-500);
   outline-offset: 2px;
 }
 

@@ -3,12 +3,6 @@ import { DOCTORS } from '../data.js'
 import Icon from './Icon.jsx'
 import SectionHead from './SectionHead.jsx'
 
-const initials = (name) =>
-  name
-    .split(' ')
-    .map((p) => p[0])
-    .join('')
-
 export default function Doctors({ onBook }) {
   const trackRef = useRef(null)
   const [perView, setPerView] = useState(2)
@@ -91,8 +85,10 @@ export default function Doctors({ onBook }) {
                   />
                 ) : (
                   <div className="doctor__placeholder" aria-hidden="true">
-                    <span className="doctor__initials">{initials(d.name)}</span>
-                    <span className="doctor__placeholder-note">Фото врача</span>
+                    <svg className="doctor__silhouette" viewBox="0 0 200 220" preserveAspectRatio="xMidYMax meet">
+                      <ellipse cx="100" cy="72" rx="40" ry="46" />
+                      <path d="M100 130c-52 0-88 26-96 70-2 10 2 20 12 20h168c10 0 14-10 12-20-8-44-44-70-96-70z" />
+                    </svg>
                   </div>
                 )}
               </div>

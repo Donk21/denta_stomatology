@@ -461,31 +461,18 @@
   object-position: center top;
 }
 .doctor__placeholder {
+  position: relative;
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
-  gap: 14px;
-  background:
-    radial-gradient(circle at 50% 38%, var(--sage-100), transparent 62%),
-    var(--sage-50);
-  color: var(--pine);
+  background: var(--sage-50);
 }
-.doctor__initials {
-  width: 120px;
-  height: 120px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: var(--surface);
-  box-shadow: var(--shadow);
-  font-family: var(--font-serif);
-  font-size: 44px;
-  font-weight: 500;
-}
-.doctor__placeholder-note {
-  font-size: 13px;
-  color: var(--ink-50);
+.doctor__silhouette {
+  display: block;
+  width: 78%;
+  max-height: 82%;
+  fill: var(--sage-300);
+  stroke: none;
 }
 .doctor__body {
   display: flex;

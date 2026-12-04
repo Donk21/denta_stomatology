@@ -1369,3 +1369,17 @@
     font-size: 22px;
   }
 }
+
+/* ---------- Services: на телефоне сначала 4 карточки ---------- */
+.services__toggle {
+  display: none;
+}
+@media (max-width: 600px) {
+  .services__grid:not(.is-expanded) .service:nth-child(n + 5) {
+    display: none;
+  }
+  .services__toggle {
+    display: flex;
+    margin-top: 20px;
+  }
+}

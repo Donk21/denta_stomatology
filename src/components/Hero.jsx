@@ -29,7 +29,7 @@ export default function Hero({ onBook }) {
               <span>лет опыта</span>
             </li>
             <li>
-              <strong>12 000</strong>
+              <strong>12 000+</strong>
               <span>пациентов</span>
             </li>
             <li>

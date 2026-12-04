@@ -1,3 +1,4 @@
+import { CLINIC } from '../data.js'
 import Icon from './Icon.jsx'
 import { scrollToId } from '../scroll.js'
 
@@ -32,8 +33,14 @@ export default function Hero({ onBook }) {
               <span>пациентов</span>
             </li>
             <li>
-              <strong>4.9</strong>
-              <span>рейтинг отзывов</span>
+              <strong>{CLINIC.rating}</strong>
+              {CLINIC.ratingSource && CLINIC.reviewsUrl ? (
+                <a href={CLINIC.reviewsUrl} target="_blank" rel="noopener noreferrer">
+                  рейтинг на {CLINIC.ratingSource}
+                </a>
+              ) : (
+                <span>{CLINIC.ratingSource ? `рейтинг на ${CLINIC.ratingSource}` : 'рейтинг отзывов'}</span>
+              )}
             </li>
           </ul>
         </div>
@@ -46,15 +53,6 @@ export default function Hero({ onBook }) {
             <span>
               Бесплатная консультация
               <small>и план лечения с ценами</small>
-            </span>
-          </div>
-          <div className="hero__badge hero__badge--rating">
-            <span className="hero__badge-icon hero__badge-icon--clay">
-              <Icon name="star" size={20} />
-            </span>
-            <span>
-              4.9 из 5
-              <small>средняя оценка пациентов</small>
             </span>
           </div>
         </div>

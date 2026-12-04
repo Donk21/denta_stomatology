@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { CLINIC, NAV } from '../data.js'
 import Icon from './Icon.jsx'
+import Logo from './Logo.jsx'
 import { scrollToId } from '../scroll.js'
 
 export default function Header({ onBook }) {
@@ -33,7 +34,7 @@ export default function Header({ onBook }) {
           }}
           aria-label="Denta — наверх"
         >
-          <img src="/assets/logo.jpg" alt="Denta" />
+          <Logo />
         </a>
 
         <nav className={`header__nav ${menuOpen ? 'is-open' : ''}`} aria-label="Основная навигация">

@@ -1,4 +1,4 @@
-import { REVIEWS } from '../data.js'
+import { CLINIC, REVIEWS } from '../data.js'
 import Icon from './Icon.jsx'
 import SectionHead from './SectionHead.jsx'
 
@@ -22,12 +22,20 @@ export default function Reviews() {
                 </span>
                 <span>
                   <strong>{r.name}</strong>
-                  <small>{r.service}</small>
+                  <small>{[r.service, r.date, r.source].filter(Boolean).join(' · ')}</small>
                 </span>
               </footer>
             </article>
           ))}
         </div>
+        {CLINIC.reviewsUrl && (
+          <div className="reviews__more">
+            <a className="btn btn--ghost" href={CLINIC.reviewsUrl} target="_blank" rel="noopener noreferrer">
+              Все отзывы{CLINIC.ratingSource ? ` на ${CLINIC.ratingSource}` : ''}
+              <Icon name="arrow" size={16} />
+            </a>
+          </div>
+        )}
       </div>
     </section>
   )

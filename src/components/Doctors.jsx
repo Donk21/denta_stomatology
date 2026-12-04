@@ -19,9 +19,13 @@ export default function Doctors({ onBook }) {
         <div className="grid grid--4">
           {DOCTORS.map((d) => (
             <article className="card doctor" key={d.name}>
-              <div className="doctor__avatar" aria-hidden="true">
-                {initials(d.name)}
-              </div>
+              {d.photo ? (
+                <img className="doctor__photo" src={d.photo} alt={`${d.name}, ${d.role.toLowerCase()}`} loading="lazy" />
+              ) : (
+                <div className="doctor__avatar" aria-hidden="true">
+                  {initials(d.name)}
+                </div>
+              )}
               <h3>{d.name}</h3>
               <p className="doctor__role">{d.role}</p>
               <p className="doctor__exp">Стаж {d.experience} лет</p>

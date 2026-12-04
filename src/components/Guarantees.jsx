@@ -6,7 +6,7 @@ export default function Guarantees() {
   return (
     <section className="section section--dark" id="guarantees">
       <div className="container">
-        <SectionHead center eyebrow="Гарантии" title="Отвечаем за результат" />
+        <SectionHead eyebrow="Гарантии" title="Отвечаем за результат" />
         <div className="grid grid--4">
           {GUARANTEES.map((g) => (
             <div className="guarantee" key={g.title}>

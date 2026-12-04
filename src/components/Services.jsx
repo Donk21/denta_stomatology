@@ -9,12 +9,11 @@ export default function Services({ onOpen }) {
         <SectionHead
           eyebrow="Услуги"
           title="Услуги и цены"
-          text="Нажмите на услугу, чтобы узнать подробности и стоимость."
+          text="Цены — ориентир. Точную стоимость врач фиксирует в плане лечения после бесплатной консультации."
         />
         <div className="grid grid--3">
-          {SERVICES.map((s, i) => (
+          {SERVICES.map((s) => (
             <button className="card service" key={s.id} onClick={() => onOpen(s)}>
-              <span className="service__num">{String(i + 1).padStart(2, '0')}</span>
               <h3>{s.title}</h3>
               <p>{s.short}</p>
               <div className="service__foot">

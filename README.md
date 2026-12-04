@@ -1,16 +1,31 @@
-# React + Vite
+# Denta — сайт стоматологической клиники
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Одностраничный сайт клиники на React + Vite. Продакшен: https://dentastomatology.vercel.app/
 
-Currently, two official plugins are available:
+## Запуск
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev      # локальный сервер разработки
+npm run build    # сборка в dist/
+npm run lint     # проверка oxlint
+```
 
-## React Compiler
+Сайт деплоится на Vercel из ветки `main`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Где менять контент
 
-## Expanding the Oxlint configuration
+Тексты, цены, врачи, отзывы и контакты лежат в `src/data.js`. Компоненты в `src/components/` их только выводят.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Поля, которые нужно заполнить реальными данными (пустые просто не показываются на сайте):
+
+| Где | Поле | Что это |
+| --- | --- | --- |
+| `CLINIC` | `ratingSource`, `reviewsUrl` | Площадка с рейтингом и ссылка на отзывы |
+| `CLINIC` | `telegram`, `whatsapp` | Ссылки на мессенджеры |
+| `CLINIC` | `legalName`, `license` | Юрлицо и номер лицензии (обязательно для медклиники) |
+| `DOCTORS` | `photo` | Портреты врачей в `public/assets/doctors/` |
+| `CASES` | `beforePhoto`, `afterPhoto` | Реальные фото «до и после» (с согласия пациентов) |
+| `REVIEWS` | `date`, `source` | Дата и площадка отзыва |
+
+Картинки кладутся в `public/assets/` и указываются путём от корня, например `'/assets/doctors/sokolova.jpg'`.

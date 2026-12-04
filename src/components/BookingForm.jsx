@@ -80,7 +80,7 @@ export default function BookingForm({ serviceId = '', onPrivacy, onDone }) {
       <label className="field">
         <span>Услуга</span>
         <select value={form.service} onChange={set('service')}>
-          <option value="">Консультация / не знаю</option>
+          <option value="">Консультация</option>
           {SERVICES.map((s) => (
             <option key={s.id} value={s.id}>
               {s.title}
